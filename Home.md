@@ -10,7 +10,7 @@
 ### Documentation:
 - **[.blang Language File]().**
 - **[.3dst Texture File]().**
-- **[options.txt Settings File]().**
+- **[options.txt Settings File](https://github.com/Cracko298/mc3dslib/wiki/Options.txt-Docs).**
 - **[Miscellaneous Tools]().**
 
 

@@ -1,0 +1,18 @@
+
+## Welcome to the <ins>mc3dslib</ins> Wiki!
+- **This is the first MC3DS Library/Module made for Python.**
+    - **Created By the Following:**
+        - **[@Cracko298](https://github.com/Cracko298).**
+        - **[@STBrian](https://github.com/STBrian).**
+        - **[@Wolfyxon](https://github.com/Wolfyxon).**
+        - **[@YT-Toaster](https://github.com/YT-Toaster).**
+
+### Documentation:
+- **[.blang Language File]().**
+- **[.3dst Texture File]().**
+- **[options.txt Settings File]().**
+- **[Miscellaneous Tools]().**
+
+
+### Notice:
+- **The Wiki is Still under development, so check back frequently for new Documentation.**

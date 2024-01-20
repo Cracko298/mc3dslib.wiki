@@ -1,7 +1,7 @@
 ## MC3DS-Options-Documentation
 - **Documentation for Minecraft 3DS's options.txt Settings File.**
 
-## Understanding the Value(s):
+### Understanding the Value(s):
 ```
 -1      : Always (force) False       *Not All Settings (Boolean)
 0       : False                      *Not All Settings (Boolean)
@@ -11,7 +11,7 @@
 #[]     : Combo List (multiple)      *Includes only Integers or Character "X"
 ```
 
-## Language String(s):
+### Language String(s):
 ```
 de_DE   : German    - Germany
 en_GB   : English   - Great Britain (UK)
@@ -31,7 +31,7 @@ zh_CN   : Zhongwen  - China
 zh_TW   : Zhongwen  - Tiwan
 ```
 
-## Setting(s) List:
+### Setting(s) List:
 ```
 mp_username                             - Username of player.                                      (Value: Character String)
 game_difficulty_new                     - Defualt Difficulty when Creating New World.              (Value: Int 0 - 4)

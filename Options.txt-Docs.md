@@ -1,4 +1,4 @@
-# MC3DS-Options-Documentation
+## MC3DS-Options-Documentation
 - **Documentation for Minecraft 3DS's options.txt Settings File.**
 
 ## Understanding the Value(s):

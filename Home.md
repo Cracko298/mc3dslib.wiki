@@ -7,7 +7,11 @@
         - **[@Wolfyxon](https://github.com/Wolfyxon).**
         - **[@YT-Toaster](https://github.com/YT-Toaster).**
 
-### Documentation:
+## Module Documentation:
+- **[mc3dslib Library/Module]().**
+
+
+### File Documentation:
 - **[.blang Language File]().**
 - **[.3dst Texture File](https://github.com/Cracko298/mc3dslib/wiki/*.3dst-Texture-File).**
 - **[options.txt Settings File](https://github.com/Cracko298/mc3dslib/wiki/Options.txt-Docs).**
